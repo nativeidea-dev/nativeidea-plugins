@@ -1,0 +1,5 @@
+name: "NativeIDEA"
+website: "https://github.com/nativeidea-dev"
+official: true
+public_keys:
+  - "TmF0aXZlSURFQS1PZmZpY2lhbC1LZXktVjEtMjAyNgE="

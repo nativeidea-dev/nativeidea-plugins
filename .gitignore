@@ -1,0 +1,5 @@
+# Binaries and OS/IDE files
+/gen-index
+.DS_Store
+.idea/
+.nativeidea/

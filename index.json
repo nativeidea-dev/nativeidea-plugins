@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "publishers": {
+    "nativeidea": {
+      "name": "NativeIDEA",
+      "website": "https://github.com/nativeidea-dev",
+      "official": true,
+      "public_keys": [
+        "TmF0aXZlSURFQS1PZmZpY2lhbC1LZXktVjEtMjAyNgE="
+      ]
+    }
+  },
+  "plugins": [
+    {
+      "id": "nativeidea.vim",
+      "name": "NativeVim",
+      "publisher": "nativeidea",
+      "publisher_name": "NativeIDEA",
+      "description": "Official IdeaVim-style modal editing plugin powered by NativeIDEA's nativeext v1 ABI.",
+      "description_locales": {
+        "zh-Hans": "基于 NativeIDEA nativeext v1 ABI 的官方 IdeaVim 风格模式编辑插件。"
+      },
+      "category": "tools",
+      "homepage": "https://github.com/nativeidea-dev/nativeidea-official-plugins/tree/main/plugins/nativevim",
+      "repository": "https://github.com/nativeidea-dev/nativeidea-official-plugins",
+      "featured": true,
+      "permissions": [
+        "host_service",
+        "log"
+      ],
+      "contributions": [
+        "actions",
+        "status_bar",
+        "settings_schema"
+      ],
+      "versions": []
+    }
+  ],
+  "revoked": {}
+}
