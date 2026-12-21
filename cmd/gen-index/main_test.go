@@ -28,11 +28,20 @@ func TestBuildIndexRepoCatalog(t *testing.T) {
 	if !ok || !pub.Official || len(pub.PublicKeys) == 0 {
 		t.Fatalf("unexpected official publisher: %+v", pub)
 	}
-	if len(idx.Plugins) != 1 || idx.Plugins[0].ID != "nativeidea.vim" {
-		t.Fatalf("unexpected plugins: %+v", idx.Plugins)
+	if len(idx.Plugins) < 2 {
+		t.Fatalf("expected at least 2 official plugins, got %+v", idx.Plugins)
 	}
-	if idx.Plugins[0].IconURL == "" || len(idx.Plugins[0].Versions) == 0 {
-		t.Fatalf("expected nativeidea.vim to declare icon_url and at least one version: %+v", idx.Plugins[0])
+	byID := make(map[string]RegistryPlugin, len(idx.Plugins))
+	for _, p := range idx.Plugins {
+		byID[p.ID] = p
+		if p.IconURL == "" || len(p.Versions) == 0 {
+			t.Fatalf("expected %s to declare icon_url and at least one version: %+v", p.ID, p)
+		}
+	}
+	for _, wantID := range []string{"nativeidea.vim", "nativeidea.mybatisx"} {
+		if _, ok := byID[wantID]; !ok {
+			t.Fatalf("expected plugin %q in catalog, got %+v", wantID, idx.Plugins)
+		}
 	}
 }
 
