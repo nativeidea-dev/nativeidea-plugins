@@ -75,6 +75,7 @@ type RegistryPlugin struct {
 	Description        string                  `yaml:"description" json:"description"`
 	DescriptionLocales map[string]string       `yaml:"description_locales,omitempty" json:"description_locales,omitempty"`
 	Category           string                  `yaml:"category" json:"category"`
+	IconURL            string                  `yaml:"icon_url,omitempty" json:"icon_url,omitempty"`
 	Homepage           string                  `yaml:"homepage,omitempty" json:"homepage,omitempty"`
 	Repository         string                  `yaml:"repository,omitempty" json:"repository,omitempty"`
 	Downloads          int                     `yaml:"downloads,omitempty" json:"downloads,omitempty"`
@@ -261,6 +262,7 @@ func loadPlugins(dir string, publishers map[string]RegistryPublisher) ([]Registr
 		p.Name = strings.TrimSpace(p.Name)
 		p.Description = strings.TrimSpace(p.Description)
 		p.Category = strings.ToLower(strings.TrimSpace(p.Category))
+		p.IconURL = strings.TrimSpace(p.IconURL)
 
 		if p.ID != fileID {
 			return nil, fmt.Errorf("plugins/%s: id %q must match filename %q", entry.Name(), p.ID, fileID)
@@ -293,6 +295,11 @@ func loadPlugins(dir string, publishers map[string]RegistryPublisher) ([]Registr
 		if !validCategories[p.Category] {
 			return nil, fmt.Errorf("plugins/%s: unsupported category %q", entry.Name(), p.Category)
 		}
+		if p.IconURL != "" {
+			if err := validateHTTPSURL(p.IconURL); err != nil {
+				return nil, fmt.Errorf("plugins/%s: icon_url: %w", entry.Name(), err)
+			}
+		}
 		if p.Homepage != "" {
 			if err := validateHTTPSURL(p.Homepage); err != nil {
 				return nil, fmt.Errorf("plugins/%s: homepage: %w", entry.Name(), err)
@@ -303,8 +310,8 @@ func loadPlugins(dir string, publishers map[string]RegistryPublisher) ([]Registr
 				return nil, fmt.Errorf("plugins/%s: repository: %w", entry.Name(), err)
 			}
 		}
-		if p.Versions == nil {
-			p.Versions = []RegistryPluginVersion{}
+		if len(p.Versions) == 0 {
+			return nil, fmt.Errorf("plugins/%s: at least one released version is required", entry.Name())
 		}
 		seenVersions := make(map[string]bool)
 		for i, v := range p.Versions {

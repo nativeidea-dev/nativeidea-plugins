@@ -6,7 +6,7 @@
       "website": "https://github.com/nativeidea-dev",
       "official": true,
       "public_keys": [
-        "TmF0aXZlSURFQS1PZmZpY2lhbC1LZXktVjEtMjAyNgE="
+        "Kov9uDxzwjU+kR2Bt5HGTYNRphFP3t7RRSq3VbUeC0A="
       ]
     }
   },
@@ -21,6 +21,7 @@
         "zh-Hans": "基于 NativeIDEA nativeext v1 ABI 的官方 IdeaVim 风格模式编辑插件。"
       },
       "category": "tools",
+      "icon_url": "https://raw.githubusercontent.com/nativeidea-dev/nativeidea-official-plugins/main/plugins/nativevim/assets/icon.png",
       "homepage": "https://github.com/nativeidea-dev/nativeidea-official-plugins/tree/main/plugins/nativevim",
       "repository": "https://github.com/nativeidea-dev/nativeidea-official-plugins",
       "featured": true,
@@ -33,7 +34,45 @@
         "status_bar",
         "settings_schema"
       ],
-      "versions": []
+      "versions": [
+        {
+          "version": "0.1.0",
+          "min_ide_version": "0.1.0",
+          "release_notes": "Initial signed official release of NativeVim supporting macOS, Linux, and Windows (x64 \u0026 arm64).",
+          "artifacts": {
+            "linux_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/nativevim/v0.1.0/nativeidea.vim-0.1.0-linux_arm64.niplugin",
+              "sha256": "9664958ed43d29428663bdebeeae088da6a52bebc9493f5dda3d0ea3db4448fb",
+              "size": 2846170
+            },
+            "linux_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/nativevim/v0.1.0/nativeidea.vim-0.1.0-linux_x64.niplugin",
+              "sha256": "09cbd6f248f78924d0726d1ab7d004fc4e7b1795bdbd5da3b09204781caae4e9",
+              "size": 3079438
+            },
+            "macos_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/nativevim/v0.1.0/nativeidea.vim-0.1.0-macos_arm64.niplugin",
+              "sha256": "18980d5d66e9cf41271a51e1960efda64758a6eb334d4a5afbfda9824d90bc2f",
+              "size": 1645094
+            },
+            "macos_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/nativevim/v0.1.0/nativeidea.vim-0.1.0-macos_x64.niplugin",
+              "sha256": "29ba02df1acf66b1af63b85e50bb91ed0deffbf5938d83ec10b505e8563b549a",
+              "size": 1738667
+            },
+            "windows_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/nativevim/v0.1.0/nativeidea.vim-0.1.0-windows_arm64.niplugin",
+              "sha256": "a54a6d21886686511462866b5abf0db03c4b9ee23090f41fda29c81c7f6b1e17",
+              "size": 2829705
+            },
+            "windows_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/nativevim/v0.1.0/nativeidea.vim-0.1.0-windows_x64.niplugin",
+              "sha256": "bc0b732b48486d72071dc457ac50e14e9dc27e90dd33285dfd68525e84f20927",
+              "size": 3085805
+            }
+          }
+        }
+      ]
     }
   ],
   "revoked": {}

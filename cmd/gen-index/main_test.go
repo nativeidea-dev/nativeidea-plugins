@@ -31,6 +31,9 @@ func TestBuildIndexRepoCatalog(t *testing.T) {
 	if len(idx.Plugins) != 1 || idx.Plugins[0].ID != "nativeidea.vim" {
 		t.Fatalf("unexpected plugins: %+v", idx.Plugins)
 	}
+	if idx.Plugins[0].IconURL == "" || len(idx.Plugins[0].Versions) == 0 {
+		t.Fatalf("expected nativeidea.vim to declare icon_url and at least one version: %+v", idx.Plugins[0])
+	}
 }
 
 func TestBuildIndexWithArtifactsAndValidationErrors(t *testing.T) {
@@ -56,6 +59,7 @@ name: Hello
 publisher: acme
 description: Sample plugin
 category: tools
+icon_url: https://raw.githubusercontent.com/acme/hello/main/assets/icon.png
 repository: https://github.com/acme/hello
 versions:
   - version: "1.0.0"
@@ -91,6 +95,43 @@ versions:
 	}
 	if len(parsed.Plugins) != 1 || parsed.Plugins[0].Versions[0].Artifacts["macos_arm64"].Size != 12345 {
 		t.Fatalf("unexpected parsed index: %+v", parsed)
+	}
+	if parsed.Plugins[0].IconURL != "https://raw.githubusercontent.com/acme/hello/main/assets/icon.png" {
+		t.Fatalf("unexpected icon_url: %q", parsed.Plugins[0].IconURL)
+	}
+
+	// Reject empty versions list (unpublished plugin).
+	if err := os.WriteFile(filepath.Join(tmp, "plugins", "acme.hello.yaml"), []byte(`id: acme.hello
+name: Hello
+publisher: acme
+description: Sample plugin
+category: tools
+versions: []
+`), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := BuildIndex(tmp); err == nil || !strings.Contains(err.Error(), "at least one released version") {
+		t.Fatalf("expected empty versions validation error, got %v", err)
+	}
+
+	// Reject non-HTTPS icon_url.
+	if err := os.WriteFile(filepath.Join(tmp, "plugins", "acme.hello.yaml"), []byte(`id: acme.hello
+name: Hello
+publisher: acme
+description: Sample plugin
+category: tools
+icon_url: http://insecure.example.com/icon.png
+versions:
+  - version: "1.0.0"
+    artifacts:
+      universal:
+        url: https://example.com/plugin.niplugin
+        sha256: "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef"
+`), 0o600); err != nil {
+		t.Fatal(err)
+	}
+	if _, err := BuildIndex(tmp); err == nil || !strings.Contains(err.Error(), "icon_url") {
+		t.Fatalf("expected icon_url https validation error, got %v", err)
 	}
 
 	// Reject non-HTTPS artifact URL.
