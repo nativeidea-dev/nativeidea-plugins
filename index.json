@@ -16,9 +16,9 @@
       "name": "MybatisX",
       "publisher": "nativeidea",
       "publisher_name": "NativeIDEA",
-      "description": "Official MyBatis \u0026 MyBatis-Plus productivity plugin for NativeIDEA: bidirectional Mapper/XML navigation, gutter icons, XML/#{}/OGNL completion, diagnostics, quick fixes, and rename augmentation.",
+      "description": "Official MyBatis \u0026 MyBatis-Plus productivity plugin for NativeIDEA: bidirectional Mapper/XML navigation, SmartJPA method completion \u0026 SQL generation, real-time SQL log restoration, offline DDL/Entity code generator, tag-preserving SQL formatter, hover type hints, XML/#{}/OGNL completion, diagnostics, quick fixes, rename augmentation, and Project View bird file icons.",
       "description_locales": {
-        "zh-Hans": "NativeIDEA 官方 MyBatis 与 MyBatis-Plus 效率插件：支持 Java/Kotlin Mapper 与 XML 双向小鸟图标跳转、定义导航、XML/#{} 与 OGNL 智能补全、语义诊断、一键生成 Statement 与重命名联动。"
+        "zh-Hans": "NativeIDEA 官方 MyBatis 与 MyBatis-Plus 效率插件：支持 Java/Kotlin Mapper 与 XML 双向小鸟图标跳转、SmartJPA 智能方法名补全与一键 SQL 生成、MyBatis SQL 日志实时还原工具窗、离线 DDL/实体代码生成器、动态标签保护型 SQL 格式化、XML/占位符/Mapper Hover 提示、Project View 专属小鸟文件图标、语义诊断与重命名联动。"
       },
       "category": "frameworks",
       "icon_url": "https://raw.githubusercontent.com/nativeidea-dev/nativeidea-official-plugins/main/plugins/mybatisx/assets/icon.png",
@@ -31,9 +31,47 @@
       ],
       "contributions": [
         "actions",
+        "tool_windows",
         "settings_schema"
       ],
       "versions": [
+        {
+          "version": "0.2.0",
+          "min_ide_version": "0.1.1",
+          "release_notes": "Phase 2 official release: SmartJPA chained method completion \u0026 SQL generation (XML + @Select/@Update/@Delete/@Insert + JDK 17 text blocks \u0026 MySQL/PostgreSQL/Oracle dialects), real-time MyBatis SQL Log tool window, offline DDL/Entity code generator (4 built-in templates), dynamic tag-preserving SQL formatter (.sqlformat/.yml/.json), XML/placeholder/Mapper Hover tooltips, and Project View \u0026 Editor Tab bird file icons.",
+          "artifacts": {
+            "linux_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.2.0/nativeidea.mybatisx-0.2.0-linux_arm64.niplugin",
+              "sha256": "e8a596aada003d7d3a40a2b60efe72bb37a8828161e68fad86af5b82d0bb827d",
+              "size": 9969288
+            },
+            "linux_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.2.0/nativeidea.mybatisx-0.2.0-linux_x64.niplugin",
+              "sha256": "cdef442b108973eece04e5134053bedf7b9815611a7f3f5b0f1913f3f6a40111",
+              "size": 10851163
+            },
+            "macos_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.2.0/nativeidea.mybatisx-0.2.0-macos_arm64.niplugin",
+              "sha256": "c8e615e8e9e13a6925aef28e26ccd4a771f1a40b93390a416912ac10a309525a",
+              "size": 5830312
+            },
+            "macos_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.2.0/nativeidea.mybatisx-0.2.0-macos_x64.niplugin",
+              "sha256": "20e815d9a0e2edf586aad23bd32a08fcd9b54501cb689bfb1eff484ce617cf29",
+              "size": 6184743
+            },
+            "windows_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.2.0/nativeidea.mybatisx-0.2.0-windows_arm64.niplugin",
+              "sha256": "dfc2d7b7f84e1fd7ec8bbfee2efb28fbe3e7ce2fc0c10af3bbc29d598f10d98c",
+              "size": 9890285
+            },
+            "windows_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.2.0/nativeidea.mybatisx-0.2.0-windows_x64.niplugin",
+              "sha256": "2feaee6ac3c95bc1f54ec34ab70f8a3af03dfe08cd282833a2cdc8a3e4b91566",
+              "size": 10829604
+            }
+          }
+        },
         {
           "version": "0.1.0",
           "min_ide_version": "0.2.0",
