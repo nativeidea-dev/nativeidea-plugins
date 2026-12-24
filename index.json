@@ -82,9 +82,9 @@
       "name": "MybatisX",
       "publisher": "nativeidea",
       "publisher_name": "NativeIDEA",
-      "description": "Official MyBatis \u0026 MyBatis-Plus productivity plugin for NativeIDEA: bidirectional Mapper/XML navigation, SmartJPA method completion \u0026 SQL generation, real-time SQL log restoration, offline DDL/Entity code generator, tag-preserving SQL formatter, hover type hints, XML/#{}/OGNL completion, diagnostics, quick fixes, rename augmentation, and Project View bird file icons.",
+      "description": "Official MyBatis \u0026 MyBatis-Plus productivity plugin for NativeIDEA: bidirectional Mapper/XML navigation, SmartJPA method completion \u0026 SQL generation, real-time SQL log restoration with Database Query Console handoff, offline DDL/Entity code generator, tag-preserving SQL formatter, hover type hints, XML/#{}/OGNL completion, diagnostics, quick fixes, rename augmentation, and Project View bird file icons.",
       "description_locales": {
-        "zh-Hans": "NativeIDEA 官方 MyBatis 与 MyBatis-Plus 效率插件：支持 Java/Kotlin Mapper 与 XML 双向小鸟图标跳转、SmartJPA 智能方法名补全与一键 SQL 生成、MyBatis SQL 日志实时还原工具窗、离线 DDL/实体代码生成器、动态标签保护型 SQL 格式化、XML/占位符/Mapper Hover 提示、Project View 专属小鸟文件图标、语义诊断与重命名联动。"
+        "zh-Hans": "NativeIDEA 官方 MyBatis 与 MyBatis-Plus 效率插件：支持 Java/Kotlin Mapper 与 XML 双向小鸟图标跳转、SmartJPA 智能方法名补全与一键 SQL 生成、MyBatis SQL 日志实时还原工具窗（支持一键在官方 Database 查询控制台运行）、离线 DDL/实体代码生成器、动态标签保护型 SQL 格式化、XML/占位符/Mapper Hover 提示、Project View 专属小鸟文件图标、语义诊断与重命名联动。"
       },
       "category": "frameworks",
       "icon_url": "https://raw.githubusercontent.com/nativeidea-dev/nativeidea-official-plugins/main/plugins/mybatisx/assets/icon.png",
@@ -101,6 +101,43 @@
         "settings_schema"
       ],
       "versions": [
+        {
+          "version": "0.3.0",
+          "min_ide_version": "0.1.4",
+          "release_notes": "Upgraded to nativeidea-plugin-sdk v0.4.0 and added bidirectional integration with the official Database plugin (nativeidea.database): detects the optional Database plugin and provides toolbar and context-menu actions in the MybatisX SQL Log tool window to open restored SQL directly in a Database Query Console (requires NativeIDEA \u003e= 0.1.4).",
+          "artifacts": {
+            "linux_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.0/nativeidea.mybatisx-0.3.0-linux_arm64.niplugin",
+              "sha256": "7f7bb7084da21d91eb6011703155e253a45be1d79c155e38a7f3ff3203d72cc1",
+              "size": 9981472
+            },
+            "linux_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.0/nativeidea.mybatisx-0.3.0-linux_x64.niplugin",
+              "sha256": "81dcdbc3f0caa1c0b663826bb18fb7cf55e9ae41be1a0887e9329d011f0de7cc",
+              "size": 10865183
+            },
+            "macos_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.0/nativeidea.mybatisx-0.3.0-macos_arm64.niplugin",
+              "sha256": "ec7192546d4eb30064fb4a013433c25e67866e6b28a7fbc53a26d6631dc7e7c3",
+              "size": 5834950
+            },
+            "macos_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.0/nativeidea.mybatisx-0.3.0-macos_x64.niplugin",
+              "sha256": "8fa69d2cd411eab2b4f517926fbff7a594df1b30a0ff865f9fa0135b94db377c",
+              "size": 6191015
+            },
+            "windows_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.0/nativeidea.mybatisx-0.3.0-windows_arm64.niplugin",
+              "sha256": "5d5ed12ac45ceed7c4dc458adb8d7d5d2eb4f9d9eb7cc57f10f17f59b1f01bc9",
+              "size": 9901062
+            },
+            "windows_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.0/nativeidea.mybatisx-0.3.0-windows_x64.niplugin",
+              "sha256": "377609a71a9ff37130400b219fe23d1de76b5053aa1c708bd71d936880066cef",
+              "size": 10839787
+            }
+          }
+        },
         {
           "version": "0.2.0",
           "min_ide_version": "0.1.1",
