@@ -1,0 +1,51 @@
+id: nativeidea.database
+name: "Database"
+publisher: nativeidea
+publisher_name: "NativeIDEA"
+description: "Official Database plugin for NativeIDEA: pure-Go PostgreSQL, MySQL/MariaDB, SQLite, and Redis drivers, Database Explorer, SQL & Redis Query Console, virtualized Table Data Editor & Redis Key Inspector, Explain Plan, streaming export, Connection URL/JDBC/.env import, OS Keychain & SSH tunnels, and schema-aware SQL intelligence."
+description_locales:
+  zh-Hans: "NativeIDEA 官方数据库插件：内置纯 Go 驱动支持 PostgreSQL、MySQL/MariaDB、SQLite 与 Redis；提供 Database Explorer 懒加载模式树、SQL 与 Redis 查询控制台（多结果集/执行计划/查询历史）、虚拟化数据表与 Redis 键值编辑器（分页/排序/事务行内编辑与流式导出）、连接串/JDBC/.env 导入、环境色标、系统钥匙串存密与 SSH 隧道、三层只读与受限模式防护、Schema 感知 SQL 补全/悬停/格式化以及与 MybatisX 的双向联动。"
+category: "tools"
+icon_url: "https://raw.githubusercontent.com/nativeidea-dev/nativeidea-official-plugins/main/plugins/database/assets/icon.png"
+homepage: "https://github.com/nativeidea-dev/nativeidea-official-plugins/tree/main/plugins/database"
+repository: "https://github.com/nativeidea-dev/nativeidea-official-plugins"
+featured: true
+permissions:
+  - host_service
+  - log
+  - secrets
+  - ssh_tunnel
+contributions:
+  - actions
+  - tool_windows
+  - status_bar
+  - settings_schema
+versions:
+  - version: "0.1.0"
+    min_ide_version: "0.1.4"
+    release_notes: "Initial signed official release of Database plugin (v0.1.0) supporting PostgreSQL, MySQL/MariaDB, SQLite, and Redis across macOS, Linux, and Windows (x64 & arm64): Database Explorer, SQL & Redis Query Console, virtualized Data Grid & Table/Key Editor with transactional DML preview, streaming CSV/TSV/JSON/SQL/Markdown export, Connection URL/JDBC/.env import, environment tags, OS Keychain secrets & SSH tunnels, three-layer read-only & Restricted Mode protection, schema-aware SQL intelligence, and bidirectional MybatisX integration."
+    artifacts:
+      macos_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.0/nativeidea.database-0.1.0-macos_arm64.niplugin"
+        sha256: "20e755274a1b651559642ce257dff393ebed893a11790f15bffda06ef8183d8e"
+        size: 6229621
+      macos_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.0/nativeidea.database-0.1.0-macos_x64.niplugin"
+        sha256: "6b96c5128dd3a78b523f68c2ddcdf7989b99f33a37f1f51861e3dda38280d725"
+        size: 6603349
+      linux_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.0/nativeidea.database-0.1.0-linux_x64.niplugin"
+        sha256: "6cae5c686143bc45f1c9e2ba64f1e7b243be9d12215af0a18de79728253f27da"
+        size: 11545413
+      linux_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.0/nativeidea.database-0.1.0-linux_arm64.niplugin"
+        sha256: "2d30fd6c14178d3e0f771a9b6ff4b856b5ad2631ae07a0918b66b5925ea5444c"
+        size: 10674171
+      windows_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.0/nativeidea.database-0.1.0-windows_x64.niplugin"
+        sha256: "f47ab4cba645ad16d29be0083d39b8b8cad8aec42f538d3f0b4249f77a93a873"
+        size: 11529266
+      windows_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.0/nativeidea.database-0.1.0-windows_arm64.niplugin"
+        sha256: "1edf9e194454fea584c0fc75fa8549feb438ee73df8b39e62146e6ad87a43074"
+        size: 10574441
