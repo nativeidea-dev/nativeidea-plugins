@@ -1,0 +1,48 @@
+id: nativeidea.google-java-format
+name: "google-java-format"
+publisher: nativeidea
+publisher_name: "NativeIDEA"
+description: "Official google-java-format plugin for NativeIDEA: reformats Java files and selections using Google Java Style (2-space) or AOSP Style (4-space), optimizes Java imports, supports Reformat Code and Format on Save, manages on-demand all-deps JAR downloads, automatically configures JDK 16+ --add-exports, and enforces Restricted Mode safety."
+description_locales:
+  zh-Hans: "NativeIDEA 官方 google-java-format 插件：支持 Google Java Style（2 空格）与 AOSP Style（4 空格）一键格式化 Java 文件与选区、优化 Java 导入、无缝接入原生 Reformat Code 与保存时格式化（Actions on Save）、按需托管下载官方 all-deps JAR、自动配置 JDK 16+ --add-exports 参数，并全面遵守受限模式安全边界。"
+category: "tools"
+icon_url: "https://raw.githubusercontent.com/nativeidea-dev/nativeidea-official-plugins/main/plugins/google-java-format/assets/icon.png"
+homepage: "https://github.com/nativeidea-dev/nativeidea-official-plugins/tree/main/plugins/google-java-format"
+repository: "https://github.com/nativeidea-dev/nativeidea-official-plugins"
+featured: true
+permissions:
+  - host_service
+  - log
+contributions:
+  - actions
+  - status_bar
+  - settings_schema
+versions:
+  - version: "0.1.0"
+    min_ide_version: "0.1.4"
+    release_notes: "Initial signed official release of google-java-format plugin (v0.1.0) across macOS, Linux, and Windows (x64 & arm64): Google Java Style (2-space) and AOSP Style (4-space) formatting for files and selections, Java import optimization, native Reformat Code and Format on Save integration, on-demand managed all-deps JAR download with SHA-256 verification, automatic JDK 16+ --add-exports configuration, status bar style toggle, and Restricted Mode safety enforcement."
+    artifacts:
+      macos_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/google-java-format/v0.1.0/nativeidea.google-java-format-0.1.0-macos_arm64.niplugin"
+        sha256: "2220e88bdeea4b48e905016b51230378a514e5a0ab524f1cce9d762aeff9eb4a"
+        size: 2780809
+      macos_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/google-java-format/v0.1.0/nativeidea.google-java-format-0.1.0-macos_x64.niplugin"
+        sha256: "87037bb826085edcd49beb0bb8f8a30cfcfa95d29710a49329d87a0b59d6f6ac"
+        size: 2979592
+      linux_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/google-java-format/v0.1.0/nativeidea.google-java-format-0.1.0-linux_x64.niplugin"
+        sha256: "7356364fb942b951e8b2d8ebd4c9d8c6f6b04d4361d13f3f48842d4babf562db"
+        size: 5352401
+      linux_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/google-java-format/v0.1.0/nativeidea.google-java-format-0.1.0-linux_arm64.niplugin"
+        sha256: "c02c352e88fff4c9cc96c70f5fbd1badefe1deb5e10594771828f32cdfe243a5"
+        size: 4889888
+      windows_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/google-java-format/v0.1.0/nativeidea.google-java-format-0.1.0-windows_x64.niplugin"
+        sha256: "91b23c54292446336e658b4a1f0fd002705ab51fd715b246146c9babb62c42f5"
+        size: 5307505
+      windows_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/google-java-format/v0.1.0/nativeidea.google-java-format-0.1.0-windows_arm64.niplugin"
+        sha256: "625f94c475f942d051a6014145779d859909ae36fee3144634539dbe64923d67"
+        size: 4819284
