@@ -39,6 +39,43 @@
       ],
       "versions": [
         {
+          "version": "0.1.1",
+          "min_ide_version": "0.1.4",
+          "release_notes": "Refreshed Database tool window stripe icon to use the built-in monochrome ExpUI database icon, exported a transparent centered 256x256 plugin icon (assets/icon.png), and added manifest-to-constant version alignment tests.",
+          "artifacts": {
+            "linux_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-linux_arm64.niplugin",
+              "sha256": "eacbd5578a2215afc03b310a620ff42e4f30b0c5ae10c307e184d89b082c254f",
+              "size": 10668582
+            },
+            "linux_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-linux_x64.niplugin",
+              "sha256": "7dda613e7d658f74820266ea83f8d2741f0107516ec72404f8a8ac387edcb2a8",
+              "size": 11540961
+            },
+            "macos_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-macos_arm64.niplugin",
+              "sha256": "1571a89ada7d4e6bd0a6c5d1ca725c92711995255737c44751d6a574d85e42bc",
+              "size": 6223415
+            },
+            "macos_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-macos_x64.niplugin",
+              "sha256": "8e6360c479810cb6a98b97d416bf5586010d95429e04486f3fcd5077fb6009c9",
+              "size": 6597517
+            },
+            "windows_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-windows_arm64.niplugin",
+              "sha256": "1e196acc4e3c25f95ae7ac652190fade7d0580474226f8ce37c0ebf286760b8f",
+              "size": 10568511
+            },
+            "windows_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-windows_x64.niplugin",
+              "sha256": "64534975767895bf425533ecc3b35e675213ae719ce76bc55685f62e3892d385",
+              "size": 11522610
+            }
+          }
+        },
+        {
           "version": "0.1.0",
           "min_ide_version": "0.1.4",
           "release_notes": "Initial signed official release of Database plugin (v0.1.0) supporting PostgreSQL, MySQL/MariaDB, SQLite, and Redis across macOS, Linux, and Windows (x64 \u0026 arm64): Database Explorer, SQL \u0026 Redis Query Console, virtualized Data Grid \u0026 Table/Key Editor with transactional DML preview, streaming CSV/TSV/JSON/SQL/Markdown export, Connection URL/JDBC/.env import, environment tags, OS Keychain secrets \u0026 SSH tunnels, three-layer read-only \u0026 Restricted Mode protection, schema-aware SQL intelligence, and bidirectional MybatisX integration.",
@@ -164,6 +201,43 @@
         "settings_schema"
       ],
       "versions": [
+        {
+          "version": "0.3.1",
+          "min_ide_version": "0.1.4",
+          "release_notes": "Aligned MybatisX tool window stripe icon with built-in monochrome ExpUI icons, updated plugin icon assets, and added manifest-to-constant version alignment tests.",
+          "artifacts": {
+            "linux_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-linux_arm64.niplugin",
+              "sha256": "d2a22773e00c5a3687c81d92e55292b76cc1b792c01e36d5003b16f4ec9e8df8",
+              "size": 9981399
+            },
+            "linux_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-linux_x64.niplugin",
+              "sha256": "cd4113e4404ef7211d5677374e97a4f0a47292a915d8c348b87bf8f923068a7e",
+              "size": 10864784
+            },
+            "macos_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-macos_arm64.niplugin",
+              "sha256": "adf0d9a85278516ce1f0ac6dd3ac30356cc38e75eb9b72c0490b4257bedd2fde",
+              "size": 5835048
+            },
+            "macos_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-macos_x64.niplugin",
+              "sha256": "ce293e4de586181a50c9ed9b854a100306a17a08c0fd2df0d3cae1664a1d89ab",
+              "size": 6191161
+            },
+            "windows_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-windows_arm64.niplugin",
+              "sha256": "8cfa12ba1d456a76fe076bd99ae0e153805a7e0168cd8ec29cbed38faa39caf5",
+              "size": 9901052
+            },
+            "windows_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-windows_x64.niplugin",
+              "sha256": "ddbed41ee38d4b02525ec84ec39397b6d192973c9e264a23b3e0bfc48b94f9e8",
+              "size": 10839803
+            }
+          }
+        },
         {
           "version": "0.3.0",
           "min_ide_version": "0.1.4",

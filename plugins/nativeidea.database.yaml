@@ -21,6 +21,34 @@ contributions:
   - status_bar
   - settings_schema
 versions:
+  - version: "0.1.1"
+    min_ide_version: "0.1.4"
+    release_notes: "Refreshed Database tool window stripe icon to use the built-in monochrome ExpUI database icon, exported a transparent centered 256x256 plugin icon (assets/icon.png), and added manifest-to-constant version alignment tests."
+    artifacts:
+      macos_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-macos_arm64.niplugin"
+        sha256: "1571a89ada7d4e6bd0a6c5d1ca725c92711995255737c44751d6a574d85e42bc"
+        size: 6223415
+      macos_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-macos_x64.niplugin"
+        sha256: "8e6360c479810cb6a98b97d416bf5586010d95429e04486f3fcd5077fb6009c9"
+        size: 6597517
+      linux_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-linux_x64.niplugin"
+        sha256: "7dda613e7d658f74820266ea83f8d2741f0107516ec72404f8a8ac387edcb2a8"
+        size: 11540961
+      linux_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-linux_arm64.niplugin"
+        sha256: "eacbd5578a2215afc03b310a620ff42e4f30b0c5ae10c307e184d89b082c254f"
+        size: 10668582
+      windows_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-windows_x64.niplugin"
+        sha256: "64534975767895bf425533ecc3b35e675213ae719ce76bc55685f62e3892d385"
+        size: 11522610
+      windows_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.1.1/nativeidea.database-0.1.1-windows_arm64.niplugin"
+        sha256: "1e196acc4e3c25f95ae7ac652190fade7d0580474226f8ce37c0ebf286760b8f"
+        size: 10568511
   - version: "0.1.0"
     min_ide_version: "0.1.4"
     release_notes: "Initial signed official release of Database plugin (v0.1.0) supporting PostgreSQL, MySQL/MariaDB, SQLite, and Redis across macOS, Linux, and Windows (x64 & arm64): Database Explorer, SQL & Redis Query Console, virtualized Data Grid & Table/Key Editor with transactional DML preview, streaming CSV/TSV/JSON/SQL/Markdown export, Connection URL/JDBC/.env import, environment tags, OS Keychain secrets & SSH tunnels, three-layer read-only & Restricted Mode protection, schema-aware SQL intelligence, and bidirectional MybatisX integration."
