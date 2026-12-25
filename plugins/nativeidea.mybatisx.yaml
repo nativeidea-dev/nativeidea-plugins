@@ -18,6 +18,34 @@ contributions:
   - tool_windows
   - settings_schema
 versions:
+  - version: "0.3.1"
+    min_ide_version: "0.1.4"
+    release_notes: "Aligned MybatisX tool window stripe icon with built-in monochrome ExpUI icons, updated plugin icon assets, and added manifest-to-constant version alignment tests."
+    artifacts:
+      macos_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-macos_arm64.niplugin"
+        sha256: "adf0d9a85278516ce1f0ac6dd3ac30356cc38e75eb9b72c0490b4257bedd2fde"
+        size: 5835048
+      macos_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-macos_x64.niplugin"
+        sha256: "ce293e4de586181a50c9ed9b854a100306a17a08c0fd2df0d3cae1664a1d89ab"
+        size: 6191161
+      linux_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-linux_x64.niplugin"
+        sha256: "cd4113e4404ef7211d5677374e97a4f0a47292a915d8c348b87bf8f923068a7e"
+        size: 10864784
+      linux_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-linux_arm64.niplugin"
+        sha256: "d2a22773e00c5a3687c81d92e55292b76cc1b792c01e36d5003b16f4ec9e8df8"
+        size: 9981399
+      windows_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-windows_x64.niplugin"
+        sha256: "ddbed41ee38d4b02525ec84ec39397b6d192973c9e264a23b3e0bfc48b94f9e8"
+        size: 10839803
+      windows_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.1/nativeidea.mybatisx-0.3.1-windows_arm64.niplugin"
+        sha256: "8cfa12ba1d456a76fe076bd99ae0e153805a7e0168cd8ec29cbed38faa39caf5"
+        size: 9901052
   - version: "0.3.0"
     min_ide_version: "0.1.4"
     release_notes: "Upgraded to nativeidea-plugin-sdk v0.4.0 and added bidirectional integration with the official Database plugin (nativeidea.database): detects the optional Database plugin and provides toolbar and context-menu actions in the MybatisX SQL Log tool window to open restored SQL directly in a Database Query Console (requires NativeIDEA >= 0.1.4)."
