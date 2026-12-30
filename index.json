@@ -182,9 +182,9 @@
       "name": "MybatisX",
       "publisher": "nativeidea",
       "publisher_name": "NativeIDEA",
-      "description": "Official MyBatis \u0026 MyBatis-Plus productivity plugin for NativeIDEA: bidirectional Mapper/XML navigation, SmartJPA method completion \u0026 SQL generation, real-time SQL log restoration with Database Query Console handoff, offline DDL/Entity code generator, tag-preserving SQL formatter, hover type hints, XML/#{}/OGNL completion, diagnostics, quick fixes, rename augmentation, and Project View bird file icons.",
+      "description": "Official MyBatis \u0026 MyBatis-Plus productivity plugin for NativeIDEA: bidirectional Mapper/XML navigation, SmartJPA method completion \u0026 SQL generation, MyBatis SQL log restoration, offline DDL/Entity code generator, MyBatis tag-preserving SQL formatter, hover type hints, diagnostics, quick fixes, rename augmentation, and Project View bird icons.",
       "description_locales": {
-        "zh-Hans": "NativeIDEA 官方 MyBatis 与 MyBatis-Plus 效率插件：支持 Java/Kotlin Mapper 与 XML 双向小鸟图标跳转、SmartJPA 智能方法名补全与一键 SQL 生成、MyBatis SQL 日志实时还原工具窗（支持一键在官方 Database 查询控制台运行）、离线 DDL/实体代码生成器、动态标签保护型 SQL 格式化、XML/占位符/Mapper Hover 提示、Project View 专属小鸟文件图标、语义诊断与重命名联动。"
+        "zh-Hans": "NativeIDEA 官方 MyBatis 与 MyBatis-Plus 效率插件：提供 Mapper/XML 双向跳转、SmartJPA 方法补全与 SQL 生成、MyBatis SQL 日志还原、离线 DDL/实体代码生成器、保留 MyBatis 标签的 SQL 格式化、悬停类型提示、诊断与快速修复、重命名联动以及项目视图小鸟图标。"
       },
       "category": "frameworks",
       "icon_url": "https://raw.githubusercontent.com/nativeidea-dev/nativeidea-official-plugins/main/plugins/mybatisx/assets/icon.png",
@@ -197,10 +197,46 @@
       ],
       "contributions": [
         "actions",
-        "tool_windows",
         "settings_schema"
       ],
       "versions": [
+        {
+          "version": "0.3.2",
+          "min_ide_version": "0.1.4",
+          "release_notes": "Removed the standalone MybatisX SQL Log tool window and sidebar entry while keeping stateless clipboard and log-text SQL restoration actions alongside all core Mapper/XML navigation, SmartJPA, DDL/Entity generator, formatter, diagnostics, and Project View features.",
+          "artifacts": {
+            "linux_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.2/nativeidea.mybatisx-0.3.2-linux_arm64.niplugin",
+              "sha256": "802a953e033fcdcbc44a6c5da44eb521fd52f0231048f14292ef831497dde49e",
+              "size": 9951140
+            },
+            "linux_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.2/nativeidea.mybatisx-0.3.2-linux_x64.niplugin",
+              "sha256": "d338a817e60ef64c4278a1bff1913aeb651354aaa7eaa1d3434a686ab42450f3",
+              "size": 10834704
+            },
+            "macos_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.2/nativeidea.mybatisx-0.3.2-macos_arm64.niplugin",
+              "sha256": "18ce6b87085f4d191726d5f5524e5c44aac61b8044ea46c8a6261a7c01b5d63a",
+              "size": 5819048
+            },
+            "macos_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.2/nativeidea.mybatisx-0.3.2-macos_x64.niplugin",
+              "sha256": "d8e11f47e0d968f7b2324e513c412456e99947d4dcd97cc070c60b84c7544ebb",
+              "size": 6172627
+            },
+            "windows_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.2/nativeidea.mybatisx-0.3.2-windows_arm64.niplugin",
+              "sha256": "65329d2302c2d836e53418271831732c9259536771513bd05b11fbc6ccc75e70",
+              "size": 9874137
+            },
+            "windows_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.3.2/nativeidea.mybatisx-0.3.2-windows_x64.niplugin",
+              "sha256": "ff22b63e7feeb1ef50981f3c175777c7258c4f8af759eb0bfaf0a83856ea5f93",
+              "size": 10814966
+            }
+          }
+        },
         {
           "version": "0.3.1",
           "min_ide_version": "0.1.4",
