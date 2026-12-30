@@ -2,9 +2,9 @@ id: nativeidea.mybatisx
 name: "MybatisX"
 publisher: nativeidea
 publisher_name: "NativeIDEA"
-description: "Official MyBatis & MyBatis-Plus productivity plugin for NativeIDEA: bidirectional Mapper/XML navigation, SmartJPA method completion & SQL generation, MyBatis SQL log restoration, offline DDL/Entity code generator, MyBatis tag-preserving SQL formatter, hover type hints, diagnostics, quick fixes, rename augmentation, and Project View bird icons."
+description: "Official MyBatis & MyBatis-Plus productivity plugin for NativeIDEA: bidirectional Mapper/XML navigation, SmartJPA method completion & SQL generation, MyBatis SQL log restoration, live Database & offline DDL/Entity code generator, schema-level SQL validation & completion, MyBatis tag-preserving SQL formatter, hover type hints, diagnostics, quick fixes, rename augmentation, and Project View bird icons."
 description_locales:
-  zh-Hans: "NativeIDEA 官方 MyBatis 与 MyBatis-Plus 效率插件：提供 Mapper/XML 双向跳转、SmartJPA 方法补全与 SQL 生成、MyBatis SQL 日志还原、离线 DDL/实体代码生成器、保留 MyBatis 标签的 SQL 格式化、悬停类型提示、诊断与快速修复、重命名联动以及项目视图小鸟图标。"
+  zh-Hans: "NativeIDEA 官方 MyBatis 与 MyBatis-Plus 效率插件：提供 Mapper/XML 双向跳转、SmartJPA 方法补全与 SQL 生成、MyBatis SQL 日志还原、在线 Database 与离线 DDL/实体代码生成器、Schema 级 SQL 校验与补全、保留 MyBatis 标签的 SQL 格式化、悬停类型提示、诊断与快速修复、重命名联动以及项目视图小鸟图标。"
 category: "frameworks"
 icon_url: "https://raw.githubusercontent.com/nativeidea-dev/nativeidea-official-plugins/main/plugins/mybatisx/assets/icon.png"
 homepage: "https://github.com/nativeidea-dev/nativeidea-official-plugins/tree/main/plugins/mybatisx"
@@ -17,6 +17,34 @@ contributions:
   - actions
   - settings_schema
 versions:
+  - version: "0.4.0"
+    min_ide_version: "0.1.7"
+    release_notes: "Phase 3 official release (nativeidea-plugin-sdk v0.5.0): connects to the official Database plugin via the host-brokered nativeidea.database.v1 read-only schema provider to deliver live Database code generation (Generate from Database) alongside offline DDL/Entity generation, plus live schema-level table/column SQL validation and completion in Mapper XML and SQL annotations (requires NativeIDEA >= 0.1.7)."
+    artifacts:
+      macos_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.0/nativeidea.mybatisx-0.4.0-macos_arm64.niplugin"
+        sha256: "219635c0d3903d40829f57655526b4796f31885ca42fc64f5ab742bfa93a9091"
+        size: 5907216
+      macos_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.0/nativeidea.mybatisx-0.4.0-macos_x64.niplugin"
+        sha256: "3ba7007c66886928aa6084029b92939d4bf8022d39be8b8e00cfbc7e48c86389"
+        size: 6263982
+      linux_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.0/nativeidea.mybatisx-0.4.0-linux_x64.niplugin"
+        sha256: "24e11dc863d5bb36d29bc261a929a06867375e0e1b94bd082e8dd0f8f2dec74e"
+        size: 10990010
+      linux_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.0/nativeidea.mybatisx-0.4.0-linux_arm64.niplugin"
+        sha256: "e21b3e44d9398bf250d5f7096a3bbe3b9e9a8f6789b4082e163366e23acfe625"
+        size: 10091551
+      windows_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.0/nativeidea.mybatisx-0.4.0-windows_x64.niplugin"
+        sha256: "4fbafd0d83270d7b31f9e393fb2ddba83f4275ca94af3caa82803cfa37d52726"
+        size: 10965056
+      windows_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.0/nativeidea.mybatisx-0.4.0-windows_arm64.niplugin"
+        sha256: "0410e2e7cf3a186399f6c270590347dd1f2d5f33000df57b43865b8f4e57cfba"
+        size: 10008717
   - version: "0.3.2"
     min_ide_version: "0.1.4"
     release_notes: "Removed the standalone MybatisX SQL Log tool window and sidebar entry while keeping stateless clipboard and log-text SQL restoration actions alongside all core Mapper/XML navigation, SmartJPA, DDL/Entity generator, formatter, diagnostics, and Project View features."
