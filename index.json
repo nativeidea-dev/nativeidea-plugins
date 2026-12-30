@@ -178,6 +178,68 @@
       ]
     },
     {
+      "id": "nativeidea.lombok",
+      "name": "Lombok",
+      "publisher": "nativeidea",
+      "publisher_name": "NativeIDEA",
+      "description": "Official Project Lombok plugin for NativeIDEA: Delombok individual annotations, classes, or entire Java files, refactor Java boilerplate to Lombok annotations, detect JPA/Builder/Value/dependency pitfalls with one-click quick fixes, and provide full lombok.config hierarchy resolution, validation, completion, and hover documentation.",
+      "description_locales": {
+        "zh-Hans": "NativeIDEA 官方 Project Lombok 插件：支持按单个注解、类或整文件执行 Delombok 展开，一键将 Java 样板代码重构为 Lombok 注解，提供 JPA/Builder/Value/依赖配置常见误用诊断与一键快速修复，以及完整的 lombok.config 层级解析、校验、补全与悬停文档支持。"
+      },
+      "category": "languages",
+      "icon_url": "https://raw.githubusercontent.com/nativeidea-dev/nativeidea-official-plugins/main/plugins/lombok/assets/icon.png",
+      "homepage": "https://github.com/nativeidea-dev/nativeidea-official-plugins/tree/main/plugins/lombok",
+      "repository": "https://github.com/nativeidea-dev/nativeidea-official-plugins",
+      "featured": true,
+      "permissions": [
+        "host_service",
+        "log"
+      ],
+      "contributions": [
+        "actions",
+        "settings_schema"
+      ],
+      "versions": [
+        {
+          "version": "0.1.0",
+          "min_ide_version": "0.1.4",
+          "release_notes": "Initial signed official release of Project Lombok plugin (v0.1.0) across macOS, Linux, and Windows (x64 \u0026 arm64): Delombok individual annotations, classes, or full Java files, refactor Java boilerplate to Lombok annotations, JPA/Builder/Value/dependency diagnostics with one-click quick fixes, full lombok.config hierarchy resolution/validation/completion/hover, and Restricted Mode safety with zero extra sidebar tool windows.",
+          "artifacts": {
+            "linux_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/lombok/v0.1.0/nativeidea.lombok-0.1.0-linux_arm64.niplugin",
+              "sha256": "4dbdc8bfc538c9f59c75b10b3be5f0273415bd8bd4feb8fefe6d31e62778154d",
+              "size": 2484345
+            },
+            "linux_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/lombok/v0.1.0/nativeidea.lombok-0.1.0-linux_x64.niplugin",
+              "sha256": "10c5cfde48f344679ab28febbab0dcf57336513ab511b3677a5f4c5541226ef2",
+              "size": 2697685
+            },
+            "macos_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/lombok/v0.1.0/nativeidea.lombok-0.1.0-macos_arm64.niplugin",
+              "sha256": "75772def70752006984e11ca80bb029ec6b3cf1bbf1080a25880a1a85f16e7e1",
+              "size": 1451986
+            },
+            "macos_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/lombok/v0.1.0/nativeidea.lombok-0.1.0-macos_x64.niplugin",
+              "sha256": "041a7ae460822a3380d294c8b3ec012538183fd1c9b9083d1e5c1792f0cb7cea",
+              "size": 1542801
+            },
+            "windows_arm64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/lombok/v0.1.0/nativeidea.lombok-0.1.0-windows_arm64.niplugin",
+              "sha256": "27d812811c64388b8c8db6fba79fa84ba83ffbb503a161af521f6d2f6fe3a19f",
+              "size": 2457673
+            },
+            "windows_x64": {
+              "url": "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/lombok/v0.1.0/nativeidea.lombok-0.1.0-windows_x64.niplugin",
+              "sha256": "fd0e2ea168432246af40ea38df4c301a2e4b3f34f88b6db71e4ec16c7c3f836b",
+              "size": 2693293
+            }
+          }
+        }
+      ]
+    },
+    {
       "id": "nativeidea.mybatisx",
       "name": "MybatisX",
       "publisher": "nativeidea",
