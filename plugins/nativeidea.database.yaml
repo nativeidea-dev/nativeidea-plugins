@@ -2,9 +2,9 @@ id: nativeidea.database
 name: "Database"
 publisher: nativeidea
 publisher_name: "NativeIDEA"
-description: "Official Database plugin for NativeIDEA: pure-Go PostgreSQL, MySQL/MariaDB, SQLite, and Redis drivers, Database Explorer, SQL & Redis Query Console, virtualized Table Data Editor & Redis Key Inspector, Explain Plan, streaming export, Connection URL/JDBC/.env import, OS Keychain & SSH tunnels, and schema-aware SQL intelligence."
+description: "Official Database plugin for NativeIDEA: pure-Go PostgreSQL, MySQL/MariaDB, SQLite, and Redis drivers, Database Explorer, SQL & Redis Query Console, virtualized Table Data Editor & Redis Key Inspector, Explain Plan, streaming export, Connection URL/JDBC/.env import, OS Keychain & SSH tunnels, schema-aware SQL intelligence, and host-brokered nativeidea.database.v1 read-only schema provider."
 description_locales:
-  zh-Hans: "NativeIDEA 官方数据库插件：内置纯 Go 驱动支持 PostgreSQL、MySQL/MariaDB、SQLite 与 Redis；提供 Database Explorer 懒加载模式树、SQL 与 Redis 查询控制台（多结果集/执行计划/查询历史）、虚拟化数据表与 Redis 键值编辑器（分页/排序/事务行内编辑与流式导出）、连接串/JDBC/.env 导入、环境色标、系统钥匙串存密与 SSH 隧道、三层只读与受限模式防护、Schema 感知 SQL 补全/悬停/格式化以及与 MybatisX 的双向联动。"
+  zh-Hans: "NativeIDEA 官方数据库插件：内置纯 Go 驱动支持 PostgreSQL、MySQL/MariaDB、SQLite 与 Redis；提供 Database Explorer 懒加载模式树、SQL 与 Redis 查询控制台（多结果集/执行计划/查询历史）、虚拟化数据表与 Redis 键值编辑器（分页/排序/事务行内编辑与流式导出）、连接串/JDBC/.env 导入、环境色标、系统钥匙串存密与 SSH 隧道、三层只读与受限模式防护、Schema 感知 SQL 补全/悬停/格式化、宿主中介的 nativeidea.database.v1 只读 Schema 提供服务以及与 MybatisX 的双向联动。"
 category: "tools"
 icon_url: "https://raw.githubusercontent.com/nativeidea-dev/nativeidea-official-plugins/main/plugins/database/assets/icon.png"
 homepage: "https://github.com/nativeidea-dev/nativeidea-official-plugins/tree/main/plugins/database"
@@ -21,6 +21,34 @@ contributions:
   - status_bar
   - settings_schema
 versions:
+  - version: "0.2.0"
+    min_ide_version: "0.1.7"
+    release_notes: "Upgraded to nativeidea-plugin-sdk v0.5.0 and added the host-brokered nativeidea.database.v1 read-only schema service provider (list_data_sources, list_tables, describe_table) so peer plugins such as MybatisX can inspect live PostgreSQL, MySQL/MariaDB, and SQLite schemas without exposing credentials or SQL write access (requires NativeIDEA >= 0.1.7)."
+    artifacts:
+      macos_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.0/nativeidea.database-0.2.0-macos_arm64.niplugin"
+        sha256: "be50802612c200773cf8aa33864cb45fee46c607fb4e0bf6b68dae93ad1fd279"
+        size: 6243449
+      macos_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.0/nativeidea.database-0.2.0-macos_x64.niplugin"
+        sha256: "d6f5789443add6366eabe9f92ba6cd4ef1c03597dfb556c8266602ca2d484508"
+        size: 6610856
+      linux_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.0/nativeidea.database-0.2.0-linux_x64.niplugin"
+        sha256: "932513d1676f7ed7d145772c61f4bdb400f21b6885b271ace94ecc29c8d00bce"
+        size: 11567534
+      linux_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.0/nativeidea.database-0.2.0-linux_arm64.niplugin"
+        sha256: "a02c1cd5ba154ddf7cd5fbb7bf3faab94226e86b58439c705ad7982d2baf71f1"
+        size: 10695668
+      windows_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.0/nativeidea.database-0.2.0-windows_x64.niplugin"
+        sha256: "e41c05f625f4fa8de0f9c7da5852f204b3029c09f1a2a8fcf53c6081f63afa60"
+        size: 11549172
+      windows_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.0/nativeidea.database-0.2.0-windows_arm64.niplugin"
+        sha256: "17c710e06ffa2c5b0087e85ed2b1d7ff960eb9af57d237ccc152b9bbb30d5f33"
+        size: 10594845
   - version: "0.1.1"
     min_ide_version: "0.1.4"
     release_notes: "Refreshed Database tool window stripe icon to use the built-in monochrome ExpUI database icon, exported a transparent centered 256x256 plugin icon (assets/icon.png), and added manifest-to-constant version alignment tests."
