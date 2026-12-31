@@ -17,6 +17,34 @@ contributions:
   - actions
   - settings_schema
 versions:
+  - version: "0.4.1"
+    min_ide_version: "0.1.7"
+    release_notes: "Major memory footprint optimization (-91.9% on large Java workspaces): releases gotreesitter trees via defer tree.Release() with pooled parsers and arena draining, stops retaining full source text in JavaFile/XMLMapper index entries, prunes non-interface class metadata and unaliases substrings, and tunes c-shared GOGC/GOMEMLIMIT with post-index FreeOSMemory."
+    artifacts:
+      macos_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.1/nativeidea.mybatisx-0.4.1-macos_arm64.niplugin"
+        sha256: "1054faf244039186bd682119ea807927053b93f20f1062fef3c6cc4ff47e7047"
+        size: 5919599
+      macos_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.1/nativeidea.mybatisx-0.4.1-macos_x64.niplugin"
+        sha256: "9f4392f3522a2003cb0849183e57d7c390d20033c3d104b43579d0755406f11b"
+        size: 6276980
+      linux_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.1/nativeidea.mybatisx-0.4.1-linux_x64.niplugin"
+        sha256: "845c0d5d7cd0f91f5043c13ed5106f10e03f9fd9fd598b830e45e65ec6438fb7"
+        size: 11023753
+      linux_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.1/nativeidea.mybatisx-0.4.1-linux_arm64.niplugin"
+        sha256: "a41c95f9ac883fc6f83c92ea2a7030914f402f46f22e59572ea1bbcaa5cd78ec"
+        size: 10120883
+      windows_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.1/nativeidea.mybatisx-0.4.1-windows_x64.niplugin"
+        sha256: "5d9334465fa691033d66049ef9a3347fa4bd112767f5fe260ed217467974fe72"
+        size: 10996423
+      windows_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/mybatisx/v0.4.1/nativeidea.mybatisx-0.4.1-windows_arm64.niplugin"
+        sha256: "39fec0afff66380d18484093fb1742b8abb2c9299464afbe0075790106c29cb4"
+        size: 10041346
   - version: "0.4.0"
     min_ide_version: "0.1.7"
     release_notes: "Phase 3 official release (nativeidea-plugin-sdk v0.5.0): connects to the official Database plugin via the host-brokered nativeidea.database.v1 read-only schema provider to deliver live Database code generation (Generate from Database) alongside offline DDL/Entity generation, plus live schema-level table/column SQL validation and completion in Mapper XML and SQL annotations (requires NativeIDEA >= 0.1.7)."

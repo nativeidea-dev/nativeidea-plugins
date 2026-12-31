@@ -21,6 +21,34 @@ contributions:
   - status_bar
   - settings_schema
 versions:
+  - version: "0.2.1"
+    min_ide_version: "0.1.7"
+    release_notes: "Aligned the Database plugin icon (icon.svg and transparent 256x256 icon.png) with the right-sidebar monochrome ExpUI three-tier cylinder outline (#8C919E) for consistent contrast across dark and light themes."
+    artifacts:
+      macos_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.1/nativeidea.database-0.2.1-macos_arm64.niplugin"
+        sha256: "1bf4d9159bced62ecce7fa950680af9c5e6f24ff696889ad1dd12660ea70463e"
+        size: 6237300
+      macos_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.1/nativeidea.database-0.2.1-macos_x64.niplugin"
+        sha256: "0d4ecc7227bc90a956052f6ce8e2b0b280a86d1855798af0660e1f78239e010e"
+        size: 6604369
+      linux_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.1/nativeidea.database-0.2.1-linux_x64.niplugin"
+        sha256: "51bdc641bbd56984e9d9b080ad64a09ad18495ca7d55e2104aeebf3ae3a66e02"
+        size: 11561336
+      linux_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.1/nativeidea.database-0.2.1-linux_arm64.niplugin"
+        sha256: "0c200ca40239d735e0e0703172c85b2260d75c107c869c6677b172deabb6fbd8"
+        size: 10689199
+      windows_x64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.1/nativeidea.database-0.2.1-windows_x64.niplugin"
+        sha256: "480c70a74874d281e89834ec641ff4401c009d85fdfe55c0fab99aaba86c7f95"
+        size: 11542914
+      windows_arm64:
+        url: "https://github.com/nativeidea-dev/nativeidea-official-plugins/releases/download/plugins/database/v0.2.1/nativeidea.database-0.2.1-windows_arm64.niplugin"
+        sha256: "8f5ef8215dc9e41aa02387c556781a996fe708e21c56e34385e97e813019786d"
+        size: 10588768
   - version: "0.2.0"
     min_ide_version: "0.1.7"
     release_notes: "Upgraded to nativeidea-plugin-sdk v0.5.0 and added the host-brokered nativeidea.database.v1 read-only schema service provider (list_data_sources, list_tables, describe_table) so peer plugins such as MybatisX can inspect live PostgreSQL, MySQL/MariaDB, and SQLite schemas without exposing credentials or SQL write access (requires NativeIDEA >= 0.1.7)."
